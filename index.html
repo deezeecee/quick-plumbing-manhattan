@@ -285,6 +285,44 @@
   .section-ctas .cta-btn{gap:8px;}
   .section-ctas .cta-btn svg{width:18px;height:18px;flex:none;}
 
+  /* ---------- Why trust us ---------- */
+  .trust-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+  }
+  .trust-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;display:flex;flex-direction:column;gap:10px;
+  }
+  .trust-icon{
+    width:42px;height:42px;border-radius:10px;flex:none;
+    background:var(--tint);border:1px solid var(--tint-line);
+    display:flex;align-items:center;justify-content:center;margin-bottom:4px;
+  }
+  .trust-icon svg{width:21px;height:21px;color:var(--accent);}
+  .trust-card h3{font-size:1.05rem;color:var(--navy);margin:0;}
+  .trust-card p{font-size:.94rem;color:#475569;margin:0;}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--tint);border-top:1px solid var(--tint-line);border-bottom:1px solid var(--tint-line);}
+  .reviews-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+  }
+  .review-card{
+    background:#fff;border:1px solid var(--tint-line);border-radius:var(--radius);
+    padding:24px;display:flex;flex-direction:column;gap:12px;
+  }
+  .stars{display:flex;gap:3px;}
+  .stars svg{width:16px;height:16px;color:var(--accent);fill:currentColor;}
+  .review-card blockquote{margin:0;font-size:.95rem;color:#334155;line-height:1.6;}
+  .review-meta{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);}
+  .review-meta strong{display:block;font-size:.92rem;color:var(--navy);}
+  .review-meta span{font-size:.84rem;color:#64748B;}
+  .reviews-note{
+    margin:28px 0 0;font-size:.85rem;color:#475569;
+  }
+
   /* ---------- Quote form ---------- */
   .quote-grid{display:grid;gap:32px;grid-template-columns:1fr;align-items:start;}
   @media(min-width:900px){.quote-grid{grid-template-columns:1fr 1.15fr;gap:48px;}}
@@ -514,6 +552,131 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>We call before we arrive and clean up before we leave</li>
         </ul>
       </div>
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY TRUST US -->
+  <section id="why-us" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Trust Us</span>
+        <h2>Why Manhattan buildings call us back</h2>
+        <p>Plumbing work in a co-op or a prewar walk-up is not the same job as plumbing work in a house. Here's what we bring to it.</p>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+          <h3>Licensed and insured</h3>
+          <p>Fully insured work with certificates issued directly to your building and managing agent, so nothing stalls at the front desk.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>Flat rates, quoted first</h3>
+          <p>You get the price before we pick up a tool, and it doesn't change once we start. No hourly meter, no overtime surcharge for evenings or weekends.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>We actually work here</h3>
+          <p>Our shop is at 1378 3rd Ave on the Upper East Side. We're not dispatching from another borough, which is why same-day usually means same-day.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18"/><path d="M9 21V9"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>
+          <h3>We know prewar buildings</h3>
+          <p>Shared stacks, original cast iron, riser shutdowns, finished plaster you can't just open up. We diagnose before we cut, and we coordinate with your super.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3>Open when things break</h3>
+          <p>7 AM to 11 PM, seven days a week, holidays included. Leaks don't wait for business hours and neither do we.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>Clean in, clean out</h3>
+          <p>Drop cloths down, shoes covered, debris carried out. Your neighbors shouldn't be able to tell we were there.</p>
+        </div>
+      </div>
+
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS
+       ============================================================
+       PLACEHOLDER CONTENT — NOT REAL CUSTOMER REVIEWS.
+       Every quote and name below was written as sample copy to show
+       the layout. Replace all six with genuine reviews (Google, Yelp,
+       etc.) before this page goes live. Publishing invented
+       testimonials as real ones is deceptive advertising under the
+       FTC's consumer review rule.
+       ============================================================ -->
+  <section id="reviews" class="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2>What our customers say</h2>
+        <p>Feedback from apartments, co-ops, and townhouses around the Upper East Side and beyond.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Kitchen sink backed up on a Sunday afternoon and I assumed I'd be waiting until Monday. They were here in about two hours, figured out it was the shared stack rather than my line, and dealt with the super directly. Price was exactly what they quoted on the phone.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>Yorkville &middot; Drain cleaning</span></div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Our board is notoriously difficult about contractors and the COI was handled before I even had to ask. That alone saved me a week of back and forth with the managing agent.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>Lenox Hill &middot; Leak repair</span></div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Water heater died in a closet you can barely stand in. Two other outfits told me the replacement wouldn't fit. These guys measured, found one that did, and had hot water back the next morning.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>Murray Hill &middot; Water heater replacement</span></div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Ceiling stain in the bedroom that turned out to be coming from two floors up. They traced it properly instead of guessing, and wrote up something clear enough that management couldn't argue about who was paying.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>Carnegie Hill &middot; Leak detection</span></div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Running toilet and a leaking shower valve in a rental I manage. Tenant said they showed up on time, were polite, and left the bathroom cleaner than they found it. I've since used them at two other units.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>Midtown East &middot; Toilet &amp; fixture repair</span></div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <blockquote>Main line backup affecting three units in the building. They camera'd the line, showed us the footage, jetted it, and explained what was going to keep happening if the board didn't address the root intrusion. Straightforward people.</blockquote>
+          <div class="review-meta"><strong>Sample Reviewer</strong><span>East Harlem &middot; Sewer &amp; main line</span></div>
+        </div>
+      </div>
+
+      <p class="reviews-note"><strong>Placeholder:</strong> these are sample reviews shown for layout purposes and are not real customer testimonials. Replace them with genuine reviews before publishing.</p>
+
       <div class="section-ctas">
         <a class="phone-btn" href="tel:+13475694855">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
