@@ -52,9 +52,11 @@
   :root{
     --navy:#102A4C;
     --navy-deep:#0B1E38;
-    --orange:#EA580C;
-    --orange-hover:#C2410C;
-    --tint:#FFF7ED;
+    --accent:#1D4ED8;
+    --accent-hover:#1E3A8A;
+    --accent-soft:#93C5FD;
+    --tint:#EFF6FF;
+    --tint-line:#BFDBFE;
     --paper:#F8FAFC;
     --ink:#0F172A;
     --line:#E2E8F0;
@@ -79,7 +81,7 @@
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
   .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 
-  :focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
 
   /* ---------- Header ---------- */
   header{
@@ -95,8 +97,10 @@
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
   .brand-mark{width:34px;height:34px;flex:none;}
   .brand-text{font-family:'Plus Jakarta Sans';font-weight:800;font-size:1.02rem;color:var(--navy);line-height:1.15;}
-  .brand-text span{display:block;font-family:'Inter';font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);}
-  .header-actions{display:flex;align-items:center;gap:12px;}
+  .brand-text span{display:block;font-family:'Inter';font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);}
+  /* Header CTAs are desktop-only; mobile uses the sticky bottom bar instead. */
+  .header-actions{display:none;align-items:center;gap:12px;}
+  @media(min-width:1024px){.header-actions{display:flex;}}
   .addr-line{
     display:none;
     font-size:.82rem;color:var(--navy);text-decoration:none;font-weight:500;
@@ -113,11 +117,11 @@
   .phone-btn svg{width:18px;height:18px;flex:none;}
   .cta-btn{
     display:inline-flex;align-items:center;
-    background:var(--orange);color:#fff;text-decoration:none;
+    background:var(--accent);color:#fff;text-decoration:none;
     padding:10px 18px;border-radius:999px;font-weight:700;font-size:.95rem;
     white-space:nowrap;
   }
-  .cta-btn:hover{background:var(--orange-hover);}
+  .cta-btn:hover{background:var(--accent-hover);}
 
   /* ---------- Hero ---------- */
   .hero{
@@ -135,14 +139,14 @@
   .eyebrow{
     display:inline-flex;align-items:center;gap:8px;
     background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
-    color:#FDBA74;font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--accent-soft);font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
     padding:6px 12px;border-radius:999px;margin-bottom:20px;
   }
   h1{font-size:clamp(2rem,4.2vw,3rem);color:#fff;max-width:14ch;}
   .hero p.lede{font-size:1.15rem;color:#CBD5E1;max-width:52ch;margin:0 0 28px;}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:32px;}
-  .hero-ctas .phone-btn{background:var(--orange);padding:14px 24px;font-size:1.05rem;}
-  .hero-ctas .phone-btn:hover{background:var(--orange-hover);}
+  .hero-ctas .phone-btn{background:var(--accent);padding:14px 24px;font-size:1.05rem;}
+  .hero-ctas .phone-btn:hover{background:var(--accent-hover);}
   .hero-ctas .ghost-btn{
     display:inline-flex;align-items:center;gap:8px;
     border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;
@@ -154,7 +158,7 @@
     background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
     padding:8px 12px;border-radius:8px;font-size:.85rem;color:#E2E8F0;
   }
-  .badge svg{width:15px;height:15px;flex:none;color:#FDBA74;}
+  .badge svg{width:15px;height:15px;flex:none;color:var(--accent-soft);}
 
   /* riser-line signature motif */
   .riser{
@@ -165,7 +169,7 @@
   @media(min-width:900px){.riser{display:block;}}
   .riser i{
     position:absolute;left:50%;transform:translateX(-50%);
-    width:8px;height:8px;border-radius:50%;background:#FDBA74;
+    width:8px;height:8px;border-radius:50%;background:var(--accent-soft);
   }
 
   /* ---------- Section shell ---------- */
@@ -173,7 +177,7 @@
   .section-head{max-width:640px;margin:0 0 40px;}
   .kicker{
     font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-    color:var(--orange);margin-bottom:10px;display:block;
+    color:var(--accent);margin-bottom:10px;display:block;
   }
   h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--navy);}
   .section-head p{color:#475569;font-size:1.02rem;max-width:60ch;}
@@ -190,7 +194,7 @@
   .trust-item{
     background:#fff;padding:20px 18px;display:flex;flex-direction:column;gap:8px;
   }
-  .trust-item svg{width:22px;height:22px;color:var(--orange);}
+  .trust-item svg{width:22px;height:22px;color:var(--accent);}
   .trust-item strong{font-size:.92rem;color:var(--navy);}
   .trust-item span{font-size:.85rem;color:#64748B;}
   .trust-item a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--line);}
@@ -207,7 +211,7 @@
   }
   .service-card::before{
     content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;
-    background:var(--orange);border-radius:0 3px 3px 0;
+    background:var(--accent);border-radius:0 3px 3px 0;
   }
   .service-num{font-family:'Plus Jakarta Sans';font-weight:800;font-size:.78rem;color:#94A3B8;letter-spacing:.06em;}
   .service-card h3{font-size:1.08rem;color:var(--navy);margin:0;}
@@ -215,7 +219,7 @@
 
   /* ---------- COI callout ---------- */
   .coi{
-    background:var(--tint);border:1px solid #FED7AA;border-radius:var(--radius);
+    background:var(--tint);border:1px solid var(--tint-line);border-radius:var(--radius);
     padding:32px;display:grid;gap:24px;grid-template-columns:1fr;
   }
   @media(min-width:760px){.coi{grid-template-columns:1.1fr 1fr;align-items:center;}}
@@ -223,7 +227,7 @@
   .coi p{color:#57534E;font-size:1rem;}
   .coi-list{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;}
   .coi-list li{display:flex;gap:10px;font-size:.94rem;color:#44403C;}
-  .coi-list svg{width:18px;height:18px;flex:none;color:var(--orange);margin-top:2px;}
+  .coi-list svg{width:18px;height:18px;flex:none;color:var(--accent);margin-top:2px;}
 
   /* ---------- Areas ---------- */
   .areas-grid{
@@ -241,7 +245,7 @@
   .area-card.home p{color:#CBD5E1;}
   .home-tag{
     display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-    background:var(--orange);color:#fff;padding:3px 8px;border-radius:999px;margin-bottom:8px;
+    background:var(--accent);color:#fff;padding:3px 8px;border-radius:999px;margin-bottom:8px;
   }
 
   /* ---------- Final CTA ---------- */
@@ -252,8 +256,8 @@
   .final-cta h2{color:#fff;}
   .final-cta p{color:#CBD5E1;max-width:52ch;margin:0 auto 28px;font-size:1.05rem;}
   .final-cta-ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;}
-  .final-cta .phone-btn{background:var(--orange);padding:16px 28px;font-size:1.1rem;}
-  .final-cta .phone-btn:hover{background:var(--orange-hover);}
+  .final-cta .phone-btn{background:var(--accent);padding:16px 28px;font-size:1.1rem;}
+  .final-cta .phone-btn:hover{background:var(--accent-hover);}
   .final-cta .ghost-btn{
     display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);
     color:#fff;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:600;
@@ -273,6 +277,50 @@
   .footer-areas a:hover{color:#fff;}
   .footer-bottom{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;color:#64748B;font-size:.82rem;}
 
+  /* ---------- Per-section CTA row (desktop only) ---------- */
+  .section-ctas{display:none;gap:14px;flex-wrap:wrap;margin-top:36px;}
+  @media(min-width:1024px){.section-ctas{display:flex;}}
+  .section-ctas .phone-btn,
+  .section-ctas .cta-btn{padding:13px 24px;font-size:1rem;}
+  .section-ctas .cta-btn{gap:8px;}
+  .section-ctas .cta-btn svg{width:18px;height:18px;flex:none;}
+
+  /* ---------- Quote form ---------- */
+  .quote-grid{display:grid;gap:32px;grid-template-columns:1fr;align-items:start;}
+  @media(min-width:900px){.quote-grid{grid-template-columns:1fr 1.15fr;gap:48px;}}
+  .quote-aside p{color:#475569;font-size:1rem;}
+  .quote-aside .quote-points{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .quote-aside .quote-points li{display:flex;gap:10px;font-size:.94rem;color:#475569;}
+  .quote-aside .quote-points svg{width:18px;height:18px;flex:none;color:var(--accent);margin-top:3px;}
+  .quote-call{
+    margin-top:24px;padding-top:20px;border-top:1px solid var(--line);
+    font-size:.94rem;color:#475569;
+  }
+  .quote-call a{color:var(--accent);font-weight:700;text-decoration:none;}
+  .quote-call a:hover{text-decoration:underline;}
+
+  .quote-form{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;display:grid;gap:16px;
+  }
+  .field{display:flex;flex-direction:column;gap:6px;}
+  .field-row{display:grid;gap:16px;grid-template-columns:1fr;}
+  @media(min-width:560px){.field-row{grid-template-columns:1fr 1fr;}}
+  .field label{font-size:.85rem;font-weight:600;color:var(--navy);}
+  .field .req{color:var(--accent);}
+  .field input,.field select,.field textarea{
+    font-family:'Inter',system-ui,sans-serif;font-size:.95rem;color:var(--ink);
+    background:#fff;border:1px solid var(--line);border-radius:8px;
+    padding:11px 13px;width:100%;
+  }
+  .field textarea{resize:vertical;min-height:104px;}
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(29,78,216,.15);
+  }
+  .quote-form .cta-btn{justify-content:center;padding:14px 24px;font-size:1rem;border:0;cursor:pointer;
+    font-family:'Inter',system-ui,sans-serif;}
+  .form-note{font-size:.8rem;color:#64748B;margin:0;}
+
   /* ---------- Mobile sticky bar ---------- */
   .mobile-bar{
     display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;
@@ -283,7 +331,7 @@
     text-decoration:none;font-weight:700;font-size:.95rem;
   }
   .mobile-bar .call{background:var(--navy);color:#fff;}
-  .mobile-bar .dir{background:var(--orange);color:#fff;}
+  .mobile-bar .quote{background:var(--accent);color:#fff;}
   .mobile-bar svg{width:17px;height:17px;}
   @media(min-width:1024px){.mobile-bar{display:none;}}
   @media(max-width:1023px){body{padding-bottom:58px;}}
@@ -302,8 +350,8 @@
     <a href="#" class="brand" aria-label="Quick Plumbing & Drain Cleaning, home">
       <svg class="brand-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <rect width="34" height="34" rx="8" fill="#102A4C"/>
-        <path d="M10 12h6a4 4 0 014 4v6M10 12v10M10 12L7 9" stroke="#FDBA74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="24" cy="24" r="2" fill="#EA580C"/>
+        <path d="M10 12h6a4 4 0 014 4v6M10 12v10M10 12L7 9" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="24" cy="24" r="2" fill="#3B82F6"/>
       </svg>
       <span class="brand-text">Quick Plumbing<span>& Drain Cleaning · Manhattan</span></span>
     </a>
@@ -313,6 +361,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <span>(347) 569-4855</span>
       </a>
+      <a class="cta-btn" href="#quote">Get A Free Quote</a>
     </div>
   </div>
 </header>
@@ -334,9 +383,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>Call (347) 569-4855</span>
         </a>
-        <a class="ghost-btn" href="https://maps.google.com/?q=1378+3rd+Ave,+New+York,+NY+10075" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Get Directions
+        <a class="ghost-btn" href="#quote">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
         </a>
       </div>
       <div class="badges">
@@ -371,6 +420,16 @@
           <strong>1378 3rd Ave</strong>
           <span><a href="https://maps.google.com/?q=1378+3rd+Ave,+New+York,+NY+10075" target="_blank" rel="noopener">Get directions &rarr;</a></span>
         </div>
+      </div>
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
       </div>
     </div>
   </section>
@@ -426,6 +485,16 @@
           <p>Rough-in and finish plumbing for renovations, fixture relocation, and supply or waste line work in older Manhattan buildings.</p>
         </div>
       </div>
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
+      </div>
     </div>
   </section>
 
@@ -434,7 +503,7 @@
     <div class="wrap">
       <div class="coi">
         <div>
-          <span class="kicker" style="color:#C2410C;">Working With Your Building</span>
+          <span class="kicker" style="color:var(--accent-hover);">Working With Your Building</span>
           <h2>We handle the paperwork your board requires</h2>
           <p>Most Manhattan co-ops and condos won't let a plumber past the lobby without a certificate of insurance naming the building and managing agent as additional insured. We take care of it before we arrive, so an unfamiliar requirement doesn't turn into a delay.</p>
         </div>
@@ -444,6 +513,16 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Comfortable with service entrances and freight elevator rules</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>We call before we arrive and clean up before we leave</li>
         </ul>
+      </div>
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
       </div>
     </div>
   </section>
@@ -507,6 +586,81 @@
           <p>Self-contained residential community with planned buildings and uniform systems.</p>
         </div>
       </div>
+      <div class="section-ctas">
+        <a class="phone-btn" href="tel:+13475694855">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call (347) 569-4855</span>
+        </a>
+        <a class="cta-btn" href="#quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="quote">
+    <div class="wrap">
+      <div class="quote-grid">
+        <div class="quote-aside">
+          <span class="kicker">Free Quote</span>
+          <h2>Tell us what's going on</h2>
+          <p>Send us the details and we'll get back to you with a flat-rate quote. For anything actively leaking or overflowing, please call instead &mdash; that gets a faster response.</p>
+          <ul class="quote-points">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Flat-rate price quoted before any work begins</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>We file your building's COI paperwork in advance</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Same-day appointments, 7 AM&ndash;11 PM, seven days</li>
+          </ul>
+          <div class="quote-call">
+            Need someone right now? Call <a href="tel:+13475694855">(347) 569-4855</a>.
+          </div>
+        </div>
+
+        <!-- NOTE: this form needs a backend endpoint before it will deliver anything.
+             Replace the action URL below with your Formspree (or similar) endpoint. -->
+        <form class="quote-form" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+          <div class="field-row">
+            <div class="field">
+              <label for="q-name">Name <span class="req">*</span></label>
+              <input id="q-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone <span class="req">*</span></label>
+              <input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-email">Email</label>
+            <input id="q-email" name="email" type="email" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="q-address">Building address &amp; apartment</label>
+            <input id="q-address" name="address" type="text" autocomplete="street-address" placeholder="e.g. 1378 3rd Ave, Apt 4B">
+          </div>
+          <div class="field">
+            <label for="q-service">What do you need?</label>
+            <select id="q-service" name="service">
+              <option value="">Select a service</option>
+              <option>Drain cleaning</option>
+              <option>Emergency plumbing</option>
+              <option>Clogged toilet / toilet repair</option>
+              <option>Leak detection &amp; pipe repair</option>
+              <option>Water heater repair or replacement</option>
+              <option>Sewer &amp; main line</option>
+              <option>Faucet, sink &amp; fixture installation</option>
+              <option>Bathroom &amp; kitchen plumbing</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-details">Details</label>
+            <textarea id="q-details" name="details" placeholder="Tell us what's happening, how long it's been going on, and the best time to reach you."></textarea>
+          </div>
+          <button class="cta-btn" type="submit">Request My Free Quote</button>
+          <p class="form-note">We'll only use your details to respond to this request. For emergencies, calling is faster.</p>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -520,9 +674,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>Call (347) 569-4855</span>
         </a>
-        <a class="ghost-btn" href="https://maps.google.com/?q=1378+3rd+Ave,+New+York,+NY+10075" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Get Directions
+        <a class="ghost-btn" href="#quote">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          Get A Free Quote
         </a>
       </div>
     </div>
@@ -534,7 +688,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="brand-text" style="color:#fff;margin-bottom:10px;">Quick Plumbing<span style="color:#FDBA74;">&amp; Drain Cleaning · Manhattan</span></div>
+        <div class="brand-text" style="color:#fff;margin-bottom:10px;">Quick Plumbing<span style="color:#93C5FD;">&amp; Drain Cleaning · Manhattan</span></div>
         <p>Flat-rate plumbing and drain cleaning for the Upper East Side and nearby Manhattan neighborhoods.</p>
       </div>
       <div class="footer-nap">
@@ -567,9 +721,9 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     Call Now
   </a>
-  <a class="dir" href="https://maps.google.com/?q=1378+3rd+Ave,+New+York,+NY+10075" target="_blank" rel="noopener">
-    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-    Directions
+  <a class="quote" href="#quote">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+    Get A Free Quote
   </a>
 </div>
 
